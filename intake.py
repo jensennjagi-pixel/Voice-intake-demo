@@ -70,7 +70,11 @@ DEMO_CASES = {
 # --- 5. SIDEBAR: API KEY & ARCHITECTURE INFO ---
 with st.sidebar:
     st.title("⚙️ Prototype Controls")
+    api_key = st.secrets.get("GEMINI_API_KEY", "")
+if not api_key:
     api_key = st.text_input("Gemini API Key (Free via Google AI Studio)", type="password")
+else:
+    st.success("🔑 API Key loaded securely")
     st.caption("Uses `gemini-2.5-flash` with strict Pydantic JSON schemas & deterministic safety rules.")
     st.divider()
     st.markdown("""
