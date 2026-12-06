@@ -75,14 +75,7 @@ if not api_key:
     api_key = st.text_input("Gemini API Key (Free via Google AI Studio)", type="password")
 else:
     st.success("🔑 API Key loaded securely")
-    st.caption("Uses `gemini-2.5-flash` with strict Pydantic JSON schemas & deterministic safety rules.")
-    st.divider()
-    st.markdown("""
-    **Why this matters for NHS Triage:**
-    - **Accessibility:** Removes typing burden for distressed or neurodivergent patients.
-    - **Auditability:** Every clinical tag maps to an exact verbatim quote.
-    - **Clinical Safety:** Deterministic keyword rules run independently of the LLM.
-    """)
+    st.caption("Uses `gemini-3.5-flash` with strict Pydantic JSON schemas & deterministic safety rules.")
 
 # --- 6. MAIN INTERFACE ---
 st.title("🩺 Voice-to-Structured Biopsychosocial Intake")
