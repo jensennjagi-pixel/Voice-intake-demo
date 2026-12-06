@@ -91,7 +91,7 @@ with col_patient:
     audio_value = st.audio_input("Record voice note (optional)")
 
     # Synthetic Text Fallback / Preset
-    selected_demo = st.selectbox("Or load a synthetic patient scenario (Conference Backup):", list(DEMO_CASES.keys()))
+    selected_demo = st.selectbox("Or load a synthetic patient scenario:", list(DEMO_CASES.keys()))
     patient_text = st.text_area(
         "Patient Narrative (Editable):",
         value=DEMO_CASES[selected_demo],
