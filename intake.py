@@ -79,7 +79,7 @@ else:
 
 # --- 6. MAIN INTERFACE ---
 st.title("🩺 Voice-to-Structured Biopsychosocial Intake")
-st.caption("Concept Prototype for **Psyomics / beseen™** — *100% Synthetic Demo Data*")
+st.caption("Concept Prototype — *100% Synthetic Demo Data*")
 
 col_patient, col_clinician = st.columns([1, 1.3], gap="large")
 
